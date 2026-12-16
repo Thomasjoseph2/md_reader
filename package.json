@@ -3,6 +3,7 @@
   "private": true,
   "description": "Markdown Folder Viewer. The app is static (app/); api/ holds the share-link functions.",
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "pg": "^8.13.0"
   }
 }
